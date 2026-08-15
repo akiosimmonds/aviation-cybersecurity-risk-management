@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+  <title id="title">Aviation SMS and cybersecurity risk management framework</title>
+  <desc id="desc">Four aviation Safety Management System components connect to the six NIST Cybersecurity Framework 2.0 functions through a shared risk-management lifecycle.</desc>
+  <defs>
+    <style>
+      text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+      .title{font-size:30px;font-weight:700;fill:#fff}.subtitle{font-size:16px;fill:#dceff7}
+      .section{font-size:18px;font-weight:700;fill:#15324b}.head{font-size:17px;font-weight:700;fill:#15324b}
+      .copy{font-size:13px;fill:#34495e}.fn{font-size:15px;font-weight:700;fill:#fff}.step{font-size:15px;font-weight:700;fill:#15324b}
+      .note{font-size:14px;fill:#5b7083}
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0l10 5-10 5z" fill="#2878a5"/></marker>
+  </defs>
+  <rect width="1200" height="650" rx="18" fill="#f4f7f9"/>
+  <path d="M18 0h1164a18 18 0 0118 18v88H0V18A18 18 0 0118 0z" fill="#15324b"/>
+  <text x="600" y="45" text-anchor="middle" class="title">Aviation SMS + Cybersecurity Risk Management</text>
+  <text x="600" y="76" text-anchor="middle" class="subtitle">Using established safety-management principles to govern cyber risk and operational resilience</text>
+
+  <text x="55" y="140" class="section">AVIATION SAFETY MANAGEMENT SYSTEM</text>
+  <g transform="translate(55 158)"><rect width="255" height="112" rx="12" fill="#dceff7" stroke="#8bbbd2"/><text x="18" y="31" class="head">Safety Policy</text><text x="18" y="57" class="copy">Leadership • accountability</text><text x="18" y="78" class="copy">objectives • resources • culture</text></g>
+  <g transform="translate(325 158)"><rect width="255" height="112" rx="12" fill="#dceff7" stroke="#8bbbd2"/><text x="18" y="31" class="head">Safety Risk Management</text><text x="18" y="57" class="copy">Hazard identification • assessment</text><text x="18" y="78" class="copy">control selection • change risk</text></g>
+  <g transform="translate(595 158)"><rect width="255" height="112" rx="12" fill="#dceff7" stroke="#8bbbd2"/><text x="18" y="31" class="head">Safety Assurance</text><text x="18" y="57" class="copy">Monitoring • testing • measurement</text><text x="18" y="78" class="copy">corrective action • validation</text></g>
+  <g transform="translate(865 158)"><rect width="280" height="112" rx="12" fill="#dceff7" stroke="#8bbbd2"/><text x="18" y="31" class="head">Safety Promotion</text><text x="18" y="57" class="copy">Training • communication • awareness</text><text x="18" y="78" class="copy">lessons learned • improvement</text></g>
+  <g stroke="#2878a5" stroke-width="3" marker-end="url(#arrow)"><path d="M182 276v42"/><path d="M452 276v42"/><path d="M722 276v42"/><path d="M1005 276v42"/></g>
+
+  <text x="55" y="346" class="section">NIST CYBERSECURITY FRAMEWORK 2.0</text>
+  <g transform="translate(55 365)"><rect width="165" height="58" rx="10" fill="#1f5a7a"/><text x="82.5" y="36" text-anchor="middle" class="fn">GOVERN</text></g>
+  <g transform="translate(240 365)"><rect width="165" height="58" rx="10" fill="#2878a5"/><text x="82.5" y="36" text-anchor="middle" class="fn">IDENTIFY</text></g>
+  <g transform="translate(425 365)"><rect width="165" height="58" rx="10" fill="#2f8fb7"/><text x="82.5" y="36" text-anchor="middle" class="fn">PROTECT</text></g>
+  <g transform="translate(610 365)"><rect width="165" height="58" rx="10" fill="#2878a5"/><text x="82.5" y="36" text-anchor="middle" class="fn">DETECT</text></g>
+  <g transform="translate(795 365)"><rect width="165" height="58" rx="10" fill="#1f5a7a"/><text x="82.5" y="36" text-anchor="middle" class="fn">RESPOND</text></g>
+  <g transform="translate(980 365)"><rect width="165" height="58" rx="10" fill="#15324b"/><text x="82.5" y="36" text-anchor="middle" class="fn">RECOVER</text></g>
+  <path d="M600 437v38" stroke="#2878a5" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <text x="55" y="503" class="section">SHARED RISK-MANAGEMENT LIFECYCLE</text>
+  <g transform="translate(55 523)"><rect width="155" height="62" rx="31" fill="#fff" stroke="#8bbbd2" stroke-width="2"/><text x="77.5" y="38" text-anchor="middle" class="step">IDENTIFY</text></g><path d="M215 554h25" stroke="#2878a5" stroke-width="3" marker-end="url(#arrow)"/>
+  <g transform="translate(250 523)"><rect width="155" height="62" rx="31" fill="#fff" stroke="#8bbbd2" stroke-width="2"/><text x="77.5" y="38" text-anchor="middle" class="step">ASSESS</text></g><path d="M410 554h25" stroke="#2878a5" stroke-width="3" marker-end="url(#arrow)"/>
+  <g transform="translate(445 523)"><rect width="155" height="62" rx="31" fill="#fff" stroke="#8bbbd2" stroke-width="2"/><text x="77.5" y="38" text-anchor="middle" class="step">CONTROL</text></g><path d="M605 554h25" stroke="#2878a5" stroke-width="3" marker-end="url(#arrow)"/>
+  <g transform="translate(640 523)"><rect width="155" height="62" rx="31" fill="#fff" stroke="#8bbbd2" stroke-width="2"/><text x="77.5" y="38" text-anchor="middle" class="step">MONITOR</text></g><path d="M800 554h25" stroke="#2878a5" stroke-width="3" marker-end="url(#arrow)"/>
+  <g transform="translate(835 523)"><rect width="155" height="62" rx="31" fill="#fff" stroke="#8bbbd2" stroke-width="2"/><text x="77.5" y="38" text-anchor="middle" class="step">RESPOND</text></g><path d="M995 554h25" stroke="#2878a5" stroke-width="3" marker-end="url(#arrow)"/>
+  <g transform="translate(1030 523)"><rect width="115" height="62" rx="31" fill="#d9ead3" stroke="#72a36a" stroke-width="2"/><text x="57.5" y="38" text-anchor="middle" class="step">IMPROVE</text></g>
+  <text x="600" y="625" text-anchor="middle" class="note">Cybersecurity becomes part of enterprise governance, operational decision-making, and continuous organizational learning.</text>
+</svg>
+

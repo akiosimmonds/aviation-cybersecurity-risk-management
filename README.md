@@ -47,6 +47,8 @@ The intended outcome is not the elimination of every disruption. It is the abili
 
 ## Framework design
 
+![Aviation SMS and cybersecurity risk management framework](diagrams/sms-cybersecurity-risk-lifecycle.svg)
+
 | Aviation SMS component | Cybersecurity application | Primary NIST CSF 2.0 functions |
 |---|---|---|
 | Safety Policy | Executive accountability, policy, risk tolerance, roles, resources | Govern |
